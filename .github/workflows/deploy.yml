@@ -21,11 +21,10 @@ jobs:
       - uses: conda-incubator/setup-miniconda@v4
         with:
           auto-update-conda: true
-          auto-activate-base: true
-          activate-environment: ""
+          activate-environment: base
           channel-priority: strict
           miniforge-version: latest
-          conda-solver: libmamba
+          conda-solver: rattler
       - name: linux conda build and upload
         shell: bash -l {0}
         env:
@@ -33,4 +32,4 @@ jobs:
         run: |
           mamba install -n base -c conda-forge conda-build anaconda-client -y
           mamba config --set anaconda_upload yes
-          conda build -c ilastik-forge -c conda-forge -m ilastik-conda-recipes/ilastik-pins.yaml --user ilastik-forge conda-recipe
+          conda build -c conda-forge -m ilastik-conda-recipes/ilastik-pins.yaml --user ilastik-forge conda-recipe
