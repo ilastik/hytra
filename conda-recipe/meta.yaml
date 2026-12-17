@@ -21,7 +21,7 @@ build:
 
 requirements:
   host:
-    - python >=3.10
+    - python
     - setuptools
     - pip
   run:
@@ -29,7 +29,7 @@ requirements:
     - h5py
     - networkx >1,<4
     - numpy>1.19,<3
-    - python >=3.10
+    - python >=3.11
     - scikit-image
     - scikit-learn
     - vigra
@@ -43,7 +43,7 @@ test:
     - pyproject.toml
   requires:
     - configargparse
-    - python 3.11
+    - python 3.13
     - pytest
     - jinja2
   imports:

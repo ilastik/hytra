@@ -11,7 +11,7 @@ dependencies:
   - nose
   - pip
   - pre_commit
-  - python 3.11
+  - python 3.13
   - scikit-image
   - scikit-learn
   - vigra
