@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hytra"
-version = "1.2.2"
+version = "1.2.3"
 description = "Tracking pipeline of the IAL lab at the University of Heidelberg. Maintained by the ilastik team."
 authors = [
     { name = "Carsten Haubold", email = "team@ilastik.org" }
