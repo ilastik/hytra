@@ -4,10 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hytra"
-version = "0.1.1"
-description = "Tracking pipeline of the IAL lab at the University of Heidelberg"
+version = "1.2.2"
+description = "Tracking pipeline of the IAL lab at the University of Heidelberg. Maintained by the ilastik team."
 authors = [
     { name = "Carsten Haubold", email = "team@ilastik.org" }
+]
+maintainers = [
+    { name = "ilastik team", email = "team@ilastik.org" }
 ]
 license = "MIT"
 license-files = ["LICENSE"]
